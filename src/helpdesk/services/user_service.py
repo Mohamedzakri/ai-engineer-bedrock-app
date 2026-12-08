@@ -1,4 +1,5 @@
 from fastapi import HTTPException, status
+
 from helpdesk.models.user_model import User
 from helpdesk.repositories.user_repository import UserRepository
 from helpdesk.schemas.user_create import UserCreate
