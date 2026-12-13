@@ -12,7 +12,6 @@ dependencies = [
     "fastapi[standard]>=0.162.2",
     "psycopg[binary]>=3.3.9",
     "pydantic-settings>=2.16.2",
-    "python-dotenv>=1.2.4",
     "sqlalchemy>=2.1.8",
 ]
 
